@@ -1,60 +1,212 @@
-<h1 align="center">Hey there 👋, I'm Muhammed Jahsid</h1>
+
+<h1 align="center">Hi 👋, I'm Muhammed Jahsid</h1>
+
+<h3 align="center">
+AI/ML • Data Engineering • Software Engineering
+</h3>
 
 <p align="center">
-  <em>Full Stack JavaScript Developer • Builder of Web Things • Curious Learner</em>
+Building intelligent applications, reliable data pipelines, and scalable software systems.
+</p>
+
+<p align="center">
+  <a href="https://linkedin.com/in/muhammed-jahsid">
+    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"/>
+  </a>
+  <a href="https://leetcode.com/u/jahsid/">
+    <img src="https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black"/>
+  </a>
+  <a href="mailto:jahsid.me@gmail.com">
+    <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white"/>
+  </a>
 </p>
 
 ---
 
-### 👨‍💻 About Me
+## 👨‍💻 About Me
 
-I'm a passionate Full Stack JavaScript Developer who loves crafting scalable web apps, solving real-world problems, and collaborating on meaningful projects. Whether it's building UI in React, handling APIs in Node.js, or deploying apps on AWS – I’m always excited to ship clean, reliable code.
+I'm a software developer with a background in full-stack development, machine learning, data engineering, and technical education.
 
-> “Code is poetry, and I enjoy writing it at 2 AM with a cup of coffee ☕”
+My interests lie at the intersection of software engineering, artificial intelligence, and data-intensive systems.
 
----
+I enjoy transforming real-world problems into practical engineering solutions, from data ingestion and processing to machine learning models, backend APIs, and application deployment.
 
-## 🔧 Technical Skills
-**Front-End**: React.js, Tailwind CSS, Material UI, Bootstrap, Redux, Redux-Toolkit, Axios, Mantine, TypeScript, Ant Design  
-**Back-End**: Node.js, Express.js, Prisma, Firebase, JWT, REST API  
-**Database**: MongoDB, PostgreSQL, MySQL, Firestore  
-**Integrations**: Razorpay, Stripe, Cloudinary, Nodemailer, Zego Cloud, Multer, Socket.IO  
-**Deployment**: NGINX, AWS EC2, Route 53 (R53)  
-**Other Tools**: Git, Linux, Vercel, Figma, Postman  
-**Programming Languages**: Python, C, Java, PHP  
-**Data Science & ML**: OpenGL, Hadoop, NumPy, Matplotlib, Pandas, Scikit-learn, TensorFlow
-
-### 🤝 Collaboration & Open Source
-
-I enjoy collaborating on full-stack projects, participating in hackathons, and contributing to open-source communities. I believe in continuous learning and love sharing what I know and learning from others.
-
-- 💬 Let's pair on a problem, review code, or brainstorm product ideas
-- 🌍 Open to freelance, full-time, or remote opportunities
+- 🔭 Currently building MovieVerse, an end-to-end data and AI engineering platform.
+- 🧠 Exploring Machine Learning, Deep Learning, Generative AI, and Agentic AI.
+- ⚙️ Developing reliable data pipelines, backend services, and intelligent applications.
+- 🌱 Strengthening my knowledge of distributed systems, MLOps, and system design.
+- 💼 Open to full-time, consulting, freelance, and remote engineering opportunities.
 
 ---
 
-### 📬 Let's Connect!
+## 🎯 Areas of Interest
 
-I'm always up for a tech chat, collaboration, or new opportunities!
-
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-blue?logo=linkedin&style=flat-square)](https://linkedin.com/in/muhammed-jahsid)  
-📧 jahsid.me@gmail.com
-
-> 🔍 *Open to roles in India, UAE, Europe, and remote-first teams around the world.*
-
----
-
-## 📊 GitHub Stats
-
-![Muhammed Jahsid's GitHub Stats](https://github-readme-stats.vercel.app/api?username=jahsid&show_icons=true&theme=radical&hide_rank=true&hide=contribs)
-
-
-## 📄 Top Languages
-
-[![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=jahsid&layout=compact&theme=radical&hide=C)](https://github.com/anuraghazra/github-readme-stats)
+- Artificial Intelligence & Machine Learning
+- Data Engineering & Distributed Data Processing
+- Generative AI & Agentic AI
+- Backend & Software Engineering
+- MLOps & AI Infrastructure
+- Forward Deployed Engineering
+- System Design & Scalable Applications
 
 ---
 
-## 🧩 GitHub Profile Summary Card
+## 🛠️ Technical Skills
 
-![Summary Card](https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=jahsid&theme=radical)
+### Programming Languages
+
+Python • Java • JavaScript • TypeScript • SQL • C • R
+
+### Machine Learning & Data Science
+
+NumPy • Pandas • Scikit-learn • TensorFlow • Matplotlib • Seaborn • Statistical Analysis • Recommendation Systems
+
+### Data Engineering
+
+PostgreSQL • SQLAlchemy • Alembic • ETL Pipelines • Data Validation • Data Quality • Hadoop
+
+### Backend Engineering
+
+Node.js • Express.js • REST APIs • Prisma • Firebase • JWT • Socket.IO
+
+### Frontend Engineering
+
+React.js • Redux • Tailwind CSS • Material UI • Bootstrap • Ant Design • Mantine
+
+### Databases
+
+PostgreSQL • MySQL • MongoDB • Firestore
+
+### Cloud, Deployment & Developer Tools
+
+AWS EC2 • Route 53 • NGINX • Linux • Git • GitHub • Vercel • Postman • Pytest
+
+### Currently Learning & Building With
+
+Apache Spark • Apache Kafka • Apache Airflow • dbt • PyTorch • Spring Boot • MLOps • RAG • LangGraph • MCP
+
+---
+
+## 🚀 Featured Projects
+
+### 🎬 MovieVerse — Data & AI Engineering Platform
+
+An evolving end-to-end engineering platform focused on movie data processing, recommendation systems, and intelligent applications.
+
+Key development areas:
+
+- ETL pipelines and data ingestion
+- Data validation and quality assurance
+- PostgreSQL database architecture
+- Database migrations and automated testing
+- Distributed data processing
+- Recommendation systems
+- Machine learning and AI integration
+
+**Roadmap:** Distributed Data Engineering → MLOps → Deep Learning → Semantic Search → Generative AI → Agentic AI
+
+[Explore Repository](https://github.com/Jahsid/movieverse)
+
+---
+
+### 🤖 Agentic Insurance Claims Platform
+
+An exploratory project focused on applying AI agents and intelligent automation to insurance claim workflows.
+
+[Explore Repository](https://github.com/Jahsid/agentic-insurance-claims-platform)
+
+---
+
+### 📈 Dynamic Pricing Strategies
+
+A project exploring data-driven pricing strategies, analytics, and machine learning applications.
+
+[Explore Repository](https://github.com/Jahsid/dynamic-pricing-strategies-)
+
+---
+
+### 📊 User Activity Analytics
+
+A project focused on user behavior, activity data, and analytical insights.
+
+[Explore Repository](https://github.com/Jahsid/user-activity-analytics)
+
+---
+
+### 💼 LinkedIn Job Extractor
+
+A project exploring job data extraction, processing, and automation.
+
+[Explore Repository](https://github.com/Jahsid/Linkedin-Job-Extractor)
+
+---
+
+### ☕ Spring Boot Todo Application
+
+A backend engineering project focused on Java, Spring Boot, REST API development, and application architecture.
+
+[Explore Repository](https://github.com/Jahsid/spring-boot-todo)
+
+
+---
+
+## 📚 Continuous Learning
+
+My current engineering learning roadmap:
+
+- Data Structures & Algorithms
+- Advanced SQL & Database Engineering
+- Distributed Data Processing
+- Machine Learning & Deep Learning
+- MLOps & Model Deployment
+- Large Language Models & RAG
+- Agentic AI & Multi-Agent Systems
+- Backend Architecture & System Design
+
+---
+
+## 💼 Open to Opportunities
+
+I'm interested in opportunities involving:
+
+- Machine Learning Engineer
+- Data Engineer
+- AI Engineer
+- Forward Deployed Engineer
+- Software Engineer
+- Backend Engineer
+
+📍 India | UAE | Europe | Remote
+
+---
+
+## 📊 GitHub Statistics
+
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=Jahsid&show_icons=true&theme=github_dark&hide_border=true" alt="GitHub Stats"/>
+</p>
+
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Jahsid&layout=compact&theme=github_dark&hide_border=true" alt="Top Languages"/>
+</p>
+
+<p align="center">
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Jahsid&theme=github_dark" alt="GitHub Profile Summary"/>
+</p>
+
+---
+
+## 🤝 Let's Connect
+
+- LinkedIn: [Muhammed Jahsid](https://linkedin.com/in/muhammed-jahsid)
+- GitHub: [Jahsid](https://github.com/Jahsid)
+- LeetCode: [jahsid](https://leetcode.com/u/jahsid/)
+- Email: jahsid.me@gmail.com
+
+Open to engineering opportunities, technical collaborations, and meaningful projects.
+
+---
+
+<p align="center">
+Learn continuously. Build consistently. Solve meaningful problems.
+</p>
